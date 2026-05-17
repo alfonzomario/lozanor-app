@@ -1,0 +1,6 @@
+.DS_Store
+.clasp.json
+.claspignore
+node_modules/
+.env
+.env.*

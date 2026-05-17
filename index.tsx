@@ -1,0 +1,1 @@
+// This file is deprecated. Use index.html for Google Apps Script deployment.
